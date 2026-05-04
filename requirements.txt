@@ -1,0 +1,28 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+pydantic==2.7.1
+pydantic-settings==2.3.0
+
+# ML-стек — pip сам разрешит граф зависимостей
+whisperx
+torch
+torchaudio
+librosa
+soundfile==0.12.1
+ffmpeg-python==0.2.0
+
+# Computer Vision
+opencv-python-headless
+imagehash==4.3.1
+Pillow
+numpy
+scipy
+
+# Diarization
+pyannote.audio
+
+# Utilities
+aiofiles==23.2.1
+httpx==0.27.0
+python-dotenv==1.0.1
